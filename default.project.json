@@ -1,0 +1,15 @@
+{
+  "name": "RoCinema_Last_Crossing",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "RoCinemaStage": {"$path":"src/Stage.luau"},
+      "RoCinemaScene": {"$path":"src/Scene.luau"},
+      "Film": {"$path":"film.json"}
+    },
+    "Lighting": {"$properties":{"ClockTime":16.8,"Brightness":2,"Ambient":[0.58,0.49,0.48],"OutdoorAmbient":[0.65,0.58,0.57],"GlobalShadows":false}},
+    "StarterPlayer":{"StarterPlayerScripts":{"Projector":{"$path":"src/Projector.client.luau"}}},
+    "Players":{"$properties":{"CharacterAutoLoads":false}},
+    "Workspace":{"$properties":{"StreamingEnabled":false}}
+  }
+}

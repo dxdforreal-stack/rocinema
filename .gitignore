@@ -1,0 +1,17 @@
+# Local data and generated outputs
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+__pycache__/
+.cache/
+build/
+dist/
+outputs/
+backups/
+*.log
+*.pyc
+*.mp4
+*.rbxl
+.DS_Store

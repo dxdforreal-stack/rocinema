@@ -1,0 +1,23 @@
+{
+  "characters": {
+    "keeper": {"coat":"dcab52","skin":"a86c53","hat":"57333c","voice":"en-us+f3","cap":"badge"},
+    "messenger": {"coat":"61989f","skin":"e2aa86","hat":"273d50","voice":"en-us+m2","cap":"visor"},
+    "mechanic": {"coat":"be746a","skin":"bd805f","hat":"363d57","voice":"en-us+f2","cap":"badge"}
+  },
+  "environments": {
+    "dock":{"defaultLight":"sunset","marks":{"entry":[-5.4,0.45],"rail":[-2.2,0],"signal":[1.9,-0.3],"gangway":[4.8,0.2]}},
+    "shelter":{"defaultLight":"blue-hour","marks":{"door":[-4.9,0.3],"bench":[-1.3,-0.78],"desk":[2.0,-0.3],"exit":[4.6,0.35]}}
+  },
+  "lights": {
+    "sunset":{"clockTime":17.4,"brightness":2.15,"ambient":[0.61,0.5,0.49],"outdoor":[0.68,0.58,0.56],"palette":"warm"},
+    "blue-hour":{"clockTime":18.65,"brightness":1.85,"ambient":[0.48,0.52,0.65],"outdoor":[0.51,0.58,0.74],"palette":"blue"},
+    "first-light":{"clockTime":6.35,"brightness":2.25,"ambient":[0.58,0.57,0.58],"outdoor":[0.68,0.68,0.7],"palette":"rose"}
+  },
+  "cameras": {
+    "establish":{"move":"arc","from":[2.0,4.2,15.0],"to":[-1.1,3.9,13.7],"fov":42},
+    "follow":{"move":"truck","from":[2.0,3.9,13.2],"to":[-0.45,3.6,12.2],"fov":42},
+    "speaker":{"move":"dolly","from":[-0.9,3.55,9.8],"to":[-0.25,3.35,8.9],"fov":39},
+    "two-shot":{"move":"dolly","from":[1.2,4.0,13.6],"to":[0.2,3.65,12.1],"fov":42},
+    "farewell":{"move":"arc","from":[-0.8,4.2,14.1],"to":[2.25,4.2,15.5],"fov":44}
+  }
+}

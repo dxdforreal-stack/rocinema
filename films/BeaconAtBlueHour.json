@@ -1,0 +1,40 @@
+{
+  "version":2,
+  "title":"Beacon at Blue Hour",
+  "fps":24,
+  "cast":{"Iona":"keeper","Kit":"messenger"},
+  "scenes":[
+    {
+      "id":"arrival",
+      "environment":"dock",
+      "blocking":{"Iona":"rail","Kit":"entry"},
+      "beats":[
+        {"walk":["Kit","signal"],"say":["Kit","I found the logbook. The ferry never made its last crossing."],"hold":0.9},
+        {"say":["Iona","Look again. Our lamp is dark. They could be waiting for our signal."],"pose":["Iona","point"],"hold":0.9},
+        {"say":["Kit","Then let's give them something to steer by."],"pose":["Kit","nod"],"hold":0.9}
+      ]
+    },
+    {
+      "id":"shelter",
+      "environment":"shelter",
+      "blocking":{"Iona":"desk","Kit":"door"},
+      "beats":[
+        {"walk":["Kit","bench"],"say":["Iona","The radio battery is gone. Sit a moment, Kit. Think."],"hold":0.6},
+        {"say":["Kit","The lantern. Da used to flash twice, then wait for an answer."],"pose":["Kit","sit"],"camera":"two-shot","hold":0.8},
+        {"say":["Iona","Two flashes it is. I'll take the lantern. You watch the water."],"pose":["Iona","relief"],"hold":0.75}
+      ]
+    },
+    {
+      "id":"answer",
+      "environment":"dock",
+      "light":"blue-hour",
+      "blocking":{"Iona":"signal","Kit":"rail"},
+      "beats":[
+        {"say":["Narrator","Across the harbor, a light blinked once. Then twice."],"hold":1.1},
+        {"say":["Kit","There! They saw us. You can see the bow turning."],"pose":["Kit","point"],"camera":"two-shot","hold":0.8},
+        {"walk":["Iona","gangway"],"say":["Iona","Come on. Let's have the rope ready when they get here."],"camera":"farewell","hold":1.5},
+        {"pose":["Kit","wave"],"hold":1.1,"camera":"farewell"}
+      ]
+    }
+  ]
+}
